@@ -1,0 +1,11 @@
+setup,n,watts_wanted,watts_on_stock,watts_lost,capped,speed_lost,system_wanted
+"full GLM-5.3, tuned engine | 24 short requests",8,229.2007,137.2608,0.4011,0.967,0.1564,398.3906
+"full GLM-5.3, tuned engine | mixed",10,223.8626,126.1767,0.4364,0.9737,0.1782,386.5071
+"full GLM-5.3, tuned engine | long",6,227.0441,136.2953,0.3997,0.951,0.1677,378.9242
+"DeepSeek V4.1 Flash, TensorFold 1.3.4 | 4K to 126K prompts",9,180.8926,174.4997,0.0353,0.2263,0.0241,299.6991
+"GLM-5.3 Flash, TensorFold 1.3.7 | 4K to 126K prompts",10,148.5273,148.4774,0.0003,0.1851,-0.0127,284.4364
+"DeepSeek V4.1 Flash, TensorFold 1.3.4 | 500K prompts",8,178.0189,171.4999,0.0366,0.2912,0.0145,281.9244
+"GLM-5.3 Flash, TensorFold 1.3.7 | 500K prompts",8,149.1164,144.7126,0.0295,0.3439,-0.0094,287.0369
+"Qwen3.8 27B, 4-bit, TensorFold from Homebrew, DFlash2 drafter",9,211.815,149.9599,0.292,0.8921,0.0868,362.3966
+"GLM-5.3, 4-bit, oMLX 0.8.3 with its kernels",16,128.2397,129.7387,-0.0117,0.0304,-0.0006,248.2428
+"Hy4, oQ4h, oMLX 0.8.4 with its kernels",12,156.1037,112.6587,0.2783,0.7078,0.086,302.6713

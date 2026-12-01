@@ -1,0 +1,15 @@
+{
+ "label": "2026-12-01-1501-24x4K-stock",
+ "workload": "24 back-to-back 4,096-token prompts after one warm-up, 512-token replies",
+ "fans": "automatic (macOS)",
+ "wired_limit_mb": 480000,
+ "engine": "tuned GLM-5.3 engine (TensorFold-based, prefill build), greedy, one stream, zero cached tokens",
+ "macos_build": "26B131",
+ "start_gate_c": 42.0,
+ "start_die_c": 41.73,
+ "status": "measured",
+ "fans_automatic_before_unlock": null,
+ "machine": "Mac Studio (Mac17,15), M5 Ultra, 80-core GPU, 512 GB",
+ "why_included": "three-way test",
+ "first_row": "the first row of requests.csv is a warm-up and is left out of every statistic"
+}

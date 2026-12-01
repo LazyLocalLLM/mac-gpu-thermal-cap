@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' role="img">
+<title>Which sensor best predicts GPU throttling?</title>
+<rect width="1600" height="900" fill="#14161F"/>
+<rect width="1600" height="10" fill="#F5D600"/>
+<text x="70.0" y="110.0" font-size="56" font-weight="650" fill="#F4F4F6" text-anchor="start">Which sensor best predicts GPU throttling?</text>
+<text x="70.0" y="162.0" font-size="30" font-weight="400" fill="#C5C9D6" text-anchor="start">Share of runs throttled once a sensor hit its earliest warning signal.</text>
+<text x="70.0" y="228.0" font-size="24" font-weight="400" fill="#8A90A2" text-anchor="start">Chance of GPU throttling</text>
+<line x1="150" x2="1530" y1="690.0" y2="690.0" stroke="#2B3040" stroke-width="2"/>
+<text x="132.0" y="698.0" font-size="24" font-weight="400" fill="#8A90A2" text-anchor="end">0%</text>
+<line x1="150" x2="1530" y1="587.5" y2="587.5" stroke="#2B3040" stroke-width="2"/>
+<text x="132.0" y="595.5" font-size="24" font-weight="400" fill="#8A90A2" text-anchor="end">25%</text>
+<line x1="150" x2="1530" y1="485.0" y2="485.0" stroke="#2B3040" stroke-width="2"/>
+<text x="132.0" y="493.0" font-size="24" font-weight="400" fill="#8A90A2" text-anchor="end">50%</text>
+<line x1="150" x2="1530" y1="382.5" y2="382.5" stroke="#2B3040" stroke-width="2"/>
+<text x="132.0" y="390.5" font-size="24" font-weight="400" fill="#8A90A2" text-anchor="end">75%</text>
+<line x1="150" x2="1530" y1="280.0" y2="280.0" stroke="#2B3040" stroke-width="2"/>
+<text x="132.0" y="288.0" font-size="24" font-weight="400" fill="#8A90A2" text-anchor="end">100%</text>
+<path d="M213.0,690.0 V357.8 A8,8 0 0 1 221.0,349.8 H355.0 A8,8 0 0 1 363.0,357.8 V690.0 Z" fill="#F5D600"/>
+<text x="288.0" y="333.8" font-size="34" font-weight="650" fill="#F4F4F6" text-anchor="middle">83.0%</text>
+<text x="288.0" y="730.0" font-size="28" font-weight="650" fill="#F4F4F6" text-anchor="middle">TVS1</text>
+<text x="288.0" y="760.0" font-size="22" font-weight="400" fill="#C5C9D6" text-anchor="middle">warns at 48.0 °C</text>
+<text x="288.0" y="788.0" font-size="22" font-weight="400" fill="#8A90A2" text-anchor="middle">hidden SMC sensor</text>
+<path d="M489.0,690.0 V384.5 A8,8 0 0 1 497.0,376.5 H631.0 A8,8 0 0 1 639.0,384.5 V690.0 Z" fill="#8E93A3"/>
+<text x="564.0" y="360.5" font-size="30" font-weight="400" fill="#C5C9D6" text-anchor="middle">76.5%</text>
+<text x="564.0" y="730.0" font-size="28" font-weight="650" fill="#F4F4F6" text-anchor="middle">TrDd</text>
+<text x="564.0" y="760.0" font-size="22" font-weight="400" fill="#C5C9D6" text-anchor="middle">warns at 62.8 °C</text>
+<text x="564.0" y="788.0" font-size="22" font-weight="400" fill="#8A90A2" text-anchor="middle">hidden SMC, runner-up</text>
+<path d="M765.0,690.0 V422.3 A8,8 0 0 1 773.0,414.3 H907.0 A8,8 0 0 1 915.0,422.3 V690.0 Z" fill="#8E93A3"/>
+<text x="840.0" y="398.3" font-size="30" font-weight="400" fill="#C5C9D6" text-anchor="middle">67.2%</text>
+<text x="840.0" y="730.0" font-size="28" font-weight="650" fill="#F4F4F6" text-anchor="middle">PMU tdie13</text>
+<text x="840.0" y="760.0" font-size="22" font-weight="400" fill="#C5C9D6" text-anchor="middle">warns at 68.6 °C</text>
+<text x="840.0" y="788.0" font-size="22" font-weight="400" fill="#8A90A2" text-anchor="middle">best of 14 die sensors</text>
+<path d="M1041.0,690.0 V452.0 A8,8 0 0 1 1049.0,444.0 H1183.0 A8,8 0 0 1 1191.0,452.0 V690.0 Z" fill="#8E93A3"/>
+<text x="1116.0" y="428.0" font-size="30" font-weight="400" fill="#C5C9D6" text-anchor="middle">60.0%</text>
+<text x="1116.0" y="730.0" font-size="28" font-weight="650" fill="#F4F4F6" text-anchor="middle">Hottest die</text>
+<text x="1116.0" y="760.0" font-size="22" font-weight="400" fill="#C5C9D6" text-anchor="middle">warns at 74.3 °C</text>
+<text x="1116.0" y="788.0" font-size="22" font-weight="400" fill="#8A90A2" text-anchor="middle">hottest of 14 dies</text>
+<path d="M1317.0,690.0 V481.9 A8,8 0 0 1 1325.0,473.9 H1459.0 A8,8 0 0 1 1467.0,481.9 V690.0 Z" fill="#8E93A3"/>
+<text x="1392.0" y="457.9" font-size="30" font-weight="400" fill="#C5C9D6" text-anchor="middle">52.7%</text>
+<text x="1392.0" y="730.0" font-size="28" font-weight="650" fill="#F4F4F6" text-anchor="middle">TVDG</text>
+<text x="1392.0" y="760.0" font-size="22" font-weight="400" fill="#C5C9D6" text-anchor="middle">warns at 80.4 °C</text>
+<text x="1392.0" y="788.0" font-size="22" font-weight="400" fill="#8A90A2" text-anchor="middle">hidden SMC, reads hottest</text>
+<line x1="150" x2="1530" y1="473.9" y2="473.9" stroke="#C5C9D6" stroke-width="3" stroke-dasharray="12 8"/>
+<line x1="1174" x2="1224" y1="221" y2="221" stroke="#C5C9D6" stroke-width="3" stroke-dasharray="12 8"/>
+<text x="1530.0" y="228.0" font-size="24" font-weight="400" fill="#C5C9D6" text-anchor="end">all 74 runs, no sensor: 52.7%</text>
+<text x="70.0" y="848.0" font-size="23" font-weight="400" fill="#8A90A2" text-anchor="start">Earliest warning signal = coolest reading at which any of 39 throttling events began · 74 runs, one M5 Ultra</text>
+</svg>

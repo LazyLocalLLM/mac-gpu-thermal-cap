@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' role="img" aria-label="Prefill speed with the fan tool on and off">
+<rect width="1600" height="900" fill="#1a1a19"/>
+<rect width="1600" height="10" fill="#f5c400"/>
+<text x="70.0" y="110.0" font-size="56" font-weight="650" fill="#f0efec" text-anchor="start">Prefill speed four minutes into a long run</text>
+<text x="70.0" y="162.0" font-size="30" font-weight="400" fill="#c3c2b7" text-anchor="start">Fans held at full speed against stock fans, M5 Ultra Mac Studio</text>
+<rect x="70.0" y="226" width="26" height="26" rx="4" fill="#898781"/>
+<text x="108.0" y="248.0" font-size="28" font-weight="400" fill="#c3c2b7" text-anchor="start">Fan tool off, stock fans</text>
+<rect x="534.0" y="226" width="26" height="26" rx="4" fill="#3987e5"/>
+<text x="572.0" y="248.0" font-size="28" font-weight="400" fill="#c3c2b7" text-anchor="start">Fan tool on, both fans at 3,625 rpm</text>
+<line x1="150" y1="700.0" x2="1530" y2="700.0" stroke="#383835" stroke-width="2"/>
+<text x="134.0" y="708.0" font-size="22" font-weight="400" fill="#898781" text-anchor="end">0</text>
+<line x1="150" y1="610.0" x2="1530" y2="610.0" stroke="#2c2c2a" stroke-width="1"/>
+<text x="134.0" y="618.0" font-size="22" font-weight="400" fill="#898781" text-anchor="end">500</text>
+<line x1="150" y1="520.0" x2="1530" y2="520.0" stroke="#2c2c2a" stroke-width="1"/>
+<text x="134.0" y="528.0" font-size="22" font-weight="400" fill="#898781" text-anchor="end">1,000</text>
+<line x1="150" y1="430.0" x2="1530" y2="430.0" stroke="#2c2c2a" stroke-width="1"/>
+<text x="134.0" y="438.0" font-size="22" font-weight="400" fill="#898781" text-anchor="end">1,500</text>
+<line x1="150" y1="340.0" x2="1530" y2="340.0" stroke="#2c2c2a" stroke-width="1"/>
+<text x="134.0" y="348.0" font-size="22" font-weight="400" fill="#898781" text-anchor="end">2,000</text>
+<text x="1530.0" y="318.0" font-size="22" font-weight="400" fill="#898781" text-anchor="end">tokens a second</text>
+<path d="M197.0,700.0 V571.4 a8.0,8.0 0 0 1 8.0,-8.0 h42.0 a8.0,8.0 0 0 1 8.0,8.0 V700.0 z" fill="#898781"><title>Full GLM-5.3 my tuned engine, Fan tool off, stock fans: 758.7 tok/s</title></path>
+<text x="226.0" y="539.4" font-size="20" font-weight="400" fill="#c3c2b7" text-anchor="middle">758.7</text>
+<text x="249.8" y="554.4" font-size="12" font-weight="400" fill="#898781" text-anchor="end">tok/s</text>
+<path d="M275.0,700.0 V544.0 a8.0,8.0 0 0 1 8.0,-8.0 h42.0 a8.0,8.0 0 0 1 8.0,8.0 V700.0 z" fill="#3987e5"><title>Full GLM-5.3 my tuned engine, Fan tool on, both fans at 3,625 rpm: 911.0 tok/s</title></path>
+<text x="304.0" y="512.0" font-size="20" font-weight="400" fill="#f0efec" text-anchor="middle">911.0</text>
+<text x="327.8" y="527.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end">tok/s</text>
+<text x="265.0" y="476.0" font-size="30" font-weight="650" fill="#f0efec" text-anchor="middle">+20.1%</text>
+<text x="265.0" y="740.0" font-size="24" font-weight="500" fill="#f0efec" text-anchor="middle">Full GLM-5.3</text>
+<text x="265.0" y="768.0" font-size="21" font-weight="400" fill="#c3c2b7" text-anchor="middle">my tuned engine</text>
+<path d="M427.0,700.0 V407.3 a8.0,8.0 0 0 1 8.0,-8.0 h42.0 a8.0,8.0 0 0 1 8.0,8.0 V700.0 z" fill="#898781"><title>Qwen3.8 27B TensorFold 1.3.7, Fan tool off, stock fans: 1,670.5 tok/s</title></path>
+<text x="456.0" y="375.3" font-size="20" font-weight="400" fill="#c3c2b7" text-anchor="middle">1,670.5</text>
+<text x="487.7" y="390.3" font-size="12" font-weight="400" fill="#898781" text-anchor="end">tok/s</text>
+<path d="M505.0,700.0 V371.9 a8.0,8.0 0 0 1 8.0,-8.0 h42.0 a8.0,8.0 0 0 1 8.0,8.0 V700.0 z" fill="#3987e5"><title>Qwen3.8 27B TensorFold 1.3.7, Fan tool on, both fans at 3,625 rpm: 1,867.4 tok/s</title></path>
+<text x="534.0" y="339.9" font-size="20" font-weight="400" fill="#f0efec" text-anchor="middle">1,867.4</text>
+<text x="565.7" y="354.9" font-size="12" font-weight="400" fill="#898781" text-anchor="end">tok/s</text>
+<text x="495.0" y="303.9" font-size="30" font-weight="650" fill="#f0efec" text-anchor="middle">+11.8%</text>
+<text x="495.0" y="740.0" font-size="24" font-weight="500" fill="#f0efec" text-anchor="middle">Qwen3.8 27B</text>
+<text x="495.0" y="768.0" font-size="21" font-weight="400" fill="#c3c2b7" text-anchor="middle">TensorFold 1.3.7</text>
+<path d="M657.0,700.0 V600.8 a8.0,8.0 0 0 1 8.0,-8.0 h42.0 a8.0,8.0 0 0 1 8.0,8.0 V700.0 z" fill="#898781"><title>Full Hy4 oMLX 0.8.4, Fan tool off, stock fans: 595.8 tok/s</title></path>
+<text x="686.0" y="568.8" font-size="20" font-weight="400" fill="#c3c2b7" text-anchor="middle">595.8</text>
+<text x="709.8" y="583.8" font-size="12" font-weight="400" fill="#898781" text-anchor="end">tok/s</text>
+<path d="M735.0,700.0 V591.3 a8.0,8.0 0 0 1 8.0,-8.0 h42.0 a8.0,8.0 0 0 1 8.0,8.0 V700.0 z" fill="#3987e5"><title>Full Hy4 oMLX 0.8.4, Fan tool on, both fans at 3,625 rpm: 648.5 tok/s</title></path>
+<text x="764.0" y="559.3" font-size="20" font-weight="400" fill="#f0efec" text-anchor="middle">648.5</text>
+<text x="787.8" y="574.3" font-size="12" font-weight="400" fill="#898781" text-anchor="end">tok/s</text>
+<text x="725.0" y="523.3" font-size="30" font-weight="650" fill="#f0efec" text-anchor="middle">+8.9%</text>
+<text x="725.0" y="740.0" font-size="24" font-weight="500" fill="#f0efec" text-anchor="middle">Full Hy4</text>
+<text x="725.0" y="768.0" font-size="21" font-weight="400" fill="#c3c2b7" text-anchor="middle">oMLX 0.8.4</text>
+<path d="M887.0,700.0 V501.0 a8.0,8.0 0 0 1 8.0,-8.0 h42.0 a8.0,8.0 0 0 1 8.0,8.0 V700.0 z" fill="#898781"><title>DeepSeek V4.1 Flash TensorFold 1.3.4, Fan tool off, stock fans: 1,150.1 tok/s</title></path>
+<text x="916.0" y="469.0" font-size="20" font-weight="400" fill="#c3c2b7" text-anchor="middle">1,150.1</text>
+<text x="947.7" y="484.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end">tok/s</text>
+<path d="M965.0,700.0 V497.0 a8.0,8.0 0 0 1 8.0,-8.0 h42.0 a8.0,8.0 0 0 1 8.0,8.0 V700.0 z" fill="#3987e5"><title>DeepSeek V4.1 Flash TensorFold 1.3.4, Fan tool on, both fans at 3,625 rpm: 1,172.2 tok/s</title></path>
+<text x="994.0" y="465.0" font-size="20" font-weight="400" fill="#f0efec" text-anchor="middle">1,172.2</text>
+<text x="1025.7" y="480.0" font-size="12" font-weight="400" fill="#898781" text-anchor="end">tok/s</text>
+<text x="955.0" y="429.0" font-size="30" font-weight="650" fill="#f0efec" text-anchor="middle">+1.9%</text>
+<text x="955.0" y="740.0" font-size="24" font-weight="500" fill="#f0efec" text-anchor="middle">DeepSeek V4.1 Flash</text>
+<text x="955.0" y="768.0" font-size="21" font-weight="400" fill="#c3c2b7" text-anchor="middle">TensorFold 1.3.4</text>
+<path d="M1117.0,700.0 V499.3 a8.0,8.0 0 0 1 8.0,-8.0 h42.0 a8.0,8.0 0 0 1 8.0,8.0 V700.0 z" fill="#898781"><title>GLM-5.3 Flash TensorFold 1.3.7, Fan tool off, stock fans: 1,159.2 tok/s</title></path>
+<text x="1146.0" y="467.3" font-size="20" font-weight="400" fill="#c3c2b7" text-anchor="middle">1,159.2</text>
+<text x="1177.7" y="482.3" font-size="12" font-weight="400" fill="#898781" text-anchor="end">tok/s</text>
+<path d="M1195.0,700.0 V501.5 a8.0,8.0 0 0 1 8.0,-8.0 h42.0 a8.0,8.0 0 0 1 8.0,8.0 V700.0 z" fill="#3987e5"><title>GLM-5.3 Flash TensorFold 1.3.7, Fan tool on, both fans at 3,625 rpm: 1,147.3 tok/s</title></path>
+<text x="1224.0" y="469.5" font-size="20" font-weight="400" fill="#f0efec" text-anchor="middle">1,147.3</text>
+<text x="1255.7" y="484.5" font-size="12" font-weight="400" fill="#898781" text-anchor="end">tok/s</text>
+<text x="1185.0" y="431.3" font-size="30" font-weight="650" fill="#f0efec" text-anchor="middle">−1.0%</text>
+<text x="1185.0" y="740.0" font-size="24" font-weight="500" fill="#f0efec" text-anchor="middle">GLM-5.3 Flash</text>
+<text x="1185.0" y="768.0" font-size="21" font-weight="400" fill="#c3c2b7" text-anchor="middle">TensorFold 1.3.7</text>
+<path d="M1347.0,700.0 V596.9 a8.0,8.0 0 0 1 8.0,-8.0 h42.0 a8.0,8.0 0 0 1 8.0,8.0 V700.0 z" fill="#898781"><title>Full GLM-5.3 oMLX 0.8.3, Fan tool off, stock fans: 617.2 tok/s</title></path>
+<text x="1376.0" y="564.9" font-size="20" font-weight="400" fill="#c3c2b7" text-anchor="middle">617.2</text>
+<text x="1399.8" y="579.9" font-size="12" font-weight="400" fill="#898781" text-anchor="end">tok/s</text>
+<path d="M1425.0,700.0 V596.8 a8.0,8.0 0 0 1 8.0,-8.0 h42.0 a8.0,8.0 0 0 1 8.0,8.0 V700.0 z" fill="#3987e5"><title>Full GLM-5.3 oMLX 0.8.3, Fan tool on, both fans at 3,625 rpm: 617.8 tok/s</title></path>
+<text x="1454.0" y="564.8" font-size="20" font-weight="400" fill="#f0efec" text-anchor="middle">617.8</text>
+<text x="1477.8" y="579.8" font-size="12" font-weight="400" fill="#898781" text-anchor="end">tok/s</text>
+<text x="1415.0" y="528.8" font-size="30" font-weight="650" fill="#f0efec" text-anchor="middle">+0.1%</text>
+<text x="1415.0" y="740.0" font-size="24" font-weight="500" fill="#f0efec" text-anchor="middle">Full GLM-5.3</text>
+<text x="1415.0" y="768.0" font-size="21" font-weight="400" fill="#c3c2b7" text-anchor="middle">oMLX 0.8.3</text>
+<text x="70.0" y="812.0" font-size="22" font-weight="400" fill="#898781" text-anchor="start">Bold figure is the gain with the fan tool on, against stock fans. Each bar is the median of 6 to 23 prompts of 3,299 to 5,463 tokens</text>
+<text x="70.0" y="842.0" font-size="22" font-weight="400" fill="#898781" text-anchor="start">that began 240 s or more into a sustained run. One stream. Stock fans stop at 2,500 rpm.</text>
+<text x="70.0" y="872.0" font-size="22" font-weight="400" fill="#898781" text-anchor="start">Mac Studio M5 Ultra, 80-core GPU, 512 GB, macOS 27.2.1. 30 Nov to 1 Dec 2026.</text>
+</svg>

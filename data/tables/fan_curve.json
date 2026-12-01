@@ -1,0 +1,1412 @@
+{
+ "floor_rpm": 1050,
+ "ceiling_rpm": 2450,
+ "samples": 2709,
+ "logs": 50,
+ "target_spread_rpm": 454.0,
+ "ranking": [
+  {
+   "reading": "smc TVS1",
+   "filter_s": 40,
+   "rmse_rpm": 201.6
+  },
+  {
+   "reading": "smc TrD8",
+   "filter_s": 80,
+   "rmse_rpm": 246.3
+  },
+  {
+   "reading": "smc TrD3",
+   "filter_s": 80,
+   "rmse_rpm": 248.1
+  },
+  {
+   "reading": "smc TrDb",
+   "filter_s": 80,
+   "rmse_rpm": 250.5
+  },
+  {
+   "reading": "smc TrDd",
+   "filter_s": 80,
+   "rmse_rpm": 252.4
+  },
+  {
+   "reading": "smc TrDc",
+   "filter_s": 80,
+   "rmse_rpm": 252.9
+  },
+  {
+   "reading": "smc TrDa",
+   "filter_s": 80,
+   "rmse_rpm": 253.2
+  },
+  {
+   "reading": "smc TSVL",
+   "filter_s": 80,
+   "rmse_rpm": 253.5
+  },
+  {
+   "reading": "smc TrD0",
+   "filter_s": 80,
+   "rmse_rpm": 254.6
+  },
+  {
+   "reading": "smc TrDe",
+   "filter_s": 80,
+   "rmse_rpm": 255.6
+  },
+  {
+   "reading": "smc TR5p",
+   "filter_s": 40,
+   "rmse_rpm": 255.8
+  },
+  {
+   "reading": "smc TaRL",
+   "filter_s": 40,
+   "rmse_rpm": 256.1
+  },
+  {
+   "reading": "smc TrD5",
+   "filter_s": 80,
+   "rmse_rpm": 256.8
+  },
+  {
+   "reading": "smc TrD2",
+   "filter_s": 80,
+   "rmse_rpm": 257.4
+  },
+  {
+   "reading": "smc TrD7",
+   "filter_s": 80,
+   "rmse_rpm": 258.3
+  },
+  {
+   "reading": "smc TSMp",
+   "filter_s": 80,
+   "rmse_rpm": 259.2
+  },
+  {
+   "reading": "smc TrD9",
+   "filter_s": 80,
+   "rmse_rpm": 259.3
+  },
+  {
+   "reading": "smc TrD1",
+   "filter_s": 80,
+   "rmse_rpm": 259.6
+  },
+  {
+   "reading": "smc TrDf",
+   "filter_s": 80,
+   "rmse_rpm": 260.1
+  },
+  {
+   "reading": "smc TrD4",
+   "filter_s": 80,
+   "rmse_rpm": 262.0
+  },
+  {
+   "reading": "smc TrDX",
+   "filter_s": 80,
+   "rmse_rpm": 262.9
+  },
+  {
+   "reading": "smc TUDe",
+   "filter_s": 80,
+   "rmse_rpm": 263.7
+  },
+  {
+   "reading": "smc TrD6",
+   "filter_s": 80,
+   "rmse_rpm": 264.0
+  },
+  {
+   "reading": "smc TUDc",
+   "filter_s": 80,
+   "rmse_rpm": 264.7
+  },
+  {
+   "reading": "smc TUDd",
+   "filter_s": 80,
+   "rmse_rpm": 266.5
+  },
+  {
+   "reading": "smc TUD3",
+   "filter_s": 80,
+   "rmse_rpm": 266.6
+  },
+  {
+   "reading": "smc TUD8",
+   "filter_s": 80,
+   "rmse_rpm": 267.6
+  },
+  {
+   "reading": "smc TUD9",
+   "filter_s": 80,
+   "rmse_rpm": 267.8
+  },
+  {
+   "reading": "smc TUDa",
+   "filter_s": 80,
+   "rmse_rpm": 267.8
+  },
+  {
+   "reading": "smc TSSp",
+   "filter_s": 80,
+   "rmse_rpm": 268.3
+  },
+  {
+   "reading": "smc TUDb",
+   "filter_s": 80,
+   "rmse_rpm": 268.4
+  },
+  {
+   "reading": "smc TUDf",
+   "filter_s": 80,
+   "rmse_rpm": 268.7
+  },
+  {
+   "reading": "smc TUD1",
+   "filter_s": 120,
+   "rmse_rpm": 270.8
+  },
+  {
+   "reading": "smc TS1p",
+   "filter_s": 80,
+   "rmse_rpm": 271.7
+  },
+  {
+   "reading": "smc TRDa",
+   "filter_s": 80,
+   "rmse_rpm": 271.9
+  },
+  {
+   "reading": "smc TRD9",
+   "filter_s": 80,
+   "rmse_rpm": 272.6
+  },
+  {
+   "reading": "smc TRDf",
+   "filter_s": 80,
+   "rmse_rpm": 273.1
+  },
+  {
+   "reading": "smc Tf54",
+   "filter_s": 80,
+   "rmse_rpm": 273.2
+  },
+  {
+   "reading": "smc Tf94",
+   "filter_s": 120,
+   "rmse_rpm": 273.5
+  },
+  {
+   "reading": "smc TRDb",
+   "filter_s": 80,
+   "rmse_rpm": 273.8
+  },
+  {
+   "reading": "smc Tf58",
+   "filter_s": 80,
+   "rmse_rpm": 274.0
+  },
+  {
+   "reading": "smc Tf5A",
+   "filter_s": 80,
+   "rmse_rpm": 274.0
+  },
+  {
+   "reading": "smc Tf98",
+   "filter_s": 120,
+   "rmse_rpm": 274.0
+  },
+  {
+   "reading": "smc TRD8",
+   "filter_s": 80,
+   "rmse_rpm": 274.2
+  },
+  {
+   "reading": "smc TRD7",
+   "filter_s": 80,
+   "rmse_rpm": 274.3
+  },
+  {
+   "reading": "smc TRD0",
+   "filter_s": 80,
+   "rmse_rpm": 274.7
+  },
+  {
+   "reading": "smc TRDc",
+   "filter_s": 80,
+   "rmse_rpm": 274.9
+  },
+  {
+   "reading": "smc TUD4",
+   "filter_s": 80,
+   "rmse_rpm": 274.9
+  },
+  {
+   "reading": "smc Tf59",
+   "filter_s": 80,
+   "rmse_rpm": 275.1
+  },
+  {
+   "reading": "smc TSVR",
+   "filter_s": 80,
+   "rmse_rpm": 275.2
+  },
+  {
+   "reading": "smc TUDX",
+   "filter_s": 120,
+   "rmse_rpm": 275.2
+  },
+  {
+   "reading": "smc Tf5B",
+   "filter_s": 80,
+   "rmse_rpm": 275.2
+  },
+  {
+   "reading": "smc TRD3",
+   "filter_s": 80,
+   "rmse_rpm": 275.5
+  },
+  {
+   "reading": "hid PMU tdev4",
+   "filter_s": 80,
+   "rmse_rpm": 275.7
+  },
+  {
+   "reading": "smc TRDd",
+   "filter_s": 80,
+   "rmse_rpm": 276.1
+  },
+  {
+   "reading": "smc TUD0",
+   "filter_s": 80,
+   "rmse_rpm": 276.1
+  },
+  {
+   "reading": "smc TRD2",
+   "filter_s": 80,
+   "rmse_rpm": 276.8
+  },
+  {
+   "reading": "smc Tf09",
+   "filter_s": 80,
+   "rmse_rpm": 277.7
+  },
+  {
+   "reading": "smc Tf08",
+   "filter_s": 80,
+   "rmse_rpm": 277.8
+  },
+  {
+   "reading": "smc TfCb",
+   "filter_s": 120,
+   "rmse_rpm": 277.8
+  },
+  {
+   "reading": "smc Tf48",
+   "filter_s": 120,
+   "rmse_rpm": 277.9
+  },
+  {
+   "reading": "smc TRDe",
+   "filter_s": 80,
+   "rmse_rpm": 278.3
+  },
+  {
+   "reading": "smc Tf44",
+   "filter_s": 120,
+   "rmse_rpm": 278.3
+  },
+  {
+   "reading": "smc TSDD",
+   "filter_s": 80,
+   "rmse_rpm": 279.3
+  },
+  {
+   "reading": "smc Tf99",
+   "filter_s": 120,
+   "rmse_rpm": 279.8
+  },
+  {
+   "reading": "smc TVS1",
+   "filter_s": 20,
+   "rmse_rpm": 280.3
+  },
+  {
+   "reading": "smc TS0p",
+   "filter_s": 80,
+   "rmse_rpm": 280.4
+  },
+  {
+   "reading": "smc Tf04",
+   "filter_s": 80,
+   "rmse_rpm": 280.5
+  },
+  {
+   "reading": "smc Tf49",
+   "filter_s": 120,
+   "rmse_rpm": 280.6
+  },
+  {
+   "reading": "smc Ts0n",
+   "filter_s": 120,
+   "rmse_rpm": 280.7
+  },
+  {
+   "reading": "smc Tf0A",
+   "filter_s": 80,
+   "rmse_rpm": 280.9
+  },
+  {
+   "reading": "smc Tf69",
+   "filter_s": 80,
+   "rmse_rpm": 281.1
+  },
+  {
+   "reading": "smc TrD6",
+   "filter_s": 120,
+   "rmse_rpm": 281.3
+  },
+  {
+   "reading": "smc Ts0a",
+   "filter_s": 120,
+   "rmse_rpm": 281.3
+  },
+  {
+   "reading": "smc TRD5",
+   "filter_s": 80,
+   "rmse_rpm": 282.1
+  },
+  {
+   "reading": "smc Ts0o",
+   "filter_s": 120,
+   "rmse_rpm": 282.2
+  },
+  {
+   "reading": "smc Ts07",
+   "filter_s": 120,
+   "rmse_rpm": 282.3
+  },
+  {
+   "reading": "smc Ts0k",
+   "filter_s": 120,
+   "rmse_rpm": 282.3
+  },
+  {
+   "reading": "smc TUD7",
+   "filter_s": 120,
+   "rmse_rpm": 282.4
+  },
+  {
+   "reading": "smc Ts0e",
+   "filter_s": 80,
+   "rmse_rpm": 282.4
+  },
+  {
+   "reading": "smc TUD5",
+   "filter_s": 120,
+   "rmse_rpm": 282.6
+  },
+  {
+   "reading": "smc Ts0p",
+   "filter_s": 120,
+   "rmse_rpm": 282.7
+  },
+  {
+   "reading": "smc TRD1",
+   "filter_s": 80,
+   "rmse_rpm": 282.9
+  },
+  {
+   "reading": "smc Ts0b",
+   "filter_s": 120,
+   "rmse_rpm": 283.0
+  },
+  {
+   "reading": "smc Tf68",
+   "filter_s": 80,
+   "rmse_rpm": 283.2
+  },
+  {
+   "reading": "smc Tf0B",
+   "filter_s": 80,
+   "rmse_rpm": 283.4
+  },
+  {
+   "reading": "smc Ts0c",
+   "filter_s": 120,
+   "rmse_rpm": 283.5
+  },
+  {
+   "reading": "smc TPSp",
+   "filter_s": 80,
+   "rmse_rpm": 283.6
+  },
+  {
+   "reading": "smc Tf64",
+   "filter_s": 80,
+   "rmse_rpm": 283.9
+  },
+  {
+   "reading": "smc Tg2l",
+   "filter_s": 120,
+   "rmse_rpm": 284.0
+  },
+  {
+   "reading": "smc TUD2",
+   "filter_s": 80,
+   "rmse_rpm": 284.1
+  },
+  {
+   "reading": "smc TUD2",
+   "filter_s": 120,
+   "rmse_rpm": 284.1
+  },
+  {
+   "reading": "smc TrD4",
+   "filter_s": 120,
+   "rmse_rpm": 284.1
+  },
+  {
+   "reading": "smc Tm0v",
+   "filter_s": 80,
+   "rmse_rpm": 284.7
+  },
+  {
+   "reading": "smc Ts0g",
+   "filter_s": 80,
+   "rmse_rpm": 284.9
+  },
+  {
+   "reading": "smc Tm1e",
+   "filter_s": 80,
+   "rmse_rpm": 285.1
+  },
+  {
+   "reading": "smc Tg0d",
+   "filter_s": 120,
+   "rmse_rpm": 285.4
+  },
+  {
+   "reading": "smc Tg0u",
+   "filter_s": 120,
+   "rmse_rpm": 285.4
+  },
+  {
+   "reading": "smc Tm19",
+   "filter_s": 80,
+   "rmse_rpm": 285.5
+  },
+  {
+   "reading": "smc Tm1c",
+   "filter_s": 80,
+   "rmse_rpm": 285.5
+  },
+  {
+   "reading": "smc Tm18",
+   "filter_s": 80,
+   "rmse_rpm": 285.8
+  },
+  {
+   "reading": "smc Tm1d",
+   "filter_s": 80,
+   "rmse_rpm": 285.8
+  },
+  {
+   "reading": "smc Ts0f",
+   "filter_s": 80,
+   "rmse_rpm": 285.8
+  },
+  {
+   "reading": "smc Tm17",
+   "filter_s": 80,
+   "rmse_rpm": 286.2
+  },
+  {
+   "reading": "smc Tm0P",
+   "filter_s": 80,
+   "rmse_rpm": 286.5
+  },
+  {
+   "reading": "smc Tm1b",
+   "filter_s": 80,
+   "rmse_rpm": 286.5
+  },
+  {
+   "reading": "smc Tm1f",
+   "filter_s": 80,
+   "rmse_rpm": 286.5
+  },
+  {
+   "reading": "smc Tm1a",
+   "filter_s": 80,
+   "rmse_rpm": 286.6
+  },
+  {
+   "reading": "smc Tg2C",
+   "filter_s": 120,
+   "rmse_rpm": 286.7
+  },
+  {
+   "reading": "smc Tm0N",
+   "filter_s": 80,
+   "rmse_rpm": 286.7
+  },
+  {
+   "reading": "smc Tg39",
+   "filter_s": 120,
+   "rmse_rpm": 287.4
+  },
+  {
+   "reading": "smc TH0x",
+   "filter_s": 20,
+   "rmse_rpm": 287.6
+  },
+  {
+   "reading": "smc Tm0L",
+   "filter_s": 80,
+   "rmse_rpm": 287.6
+  },
+  {
+   "reading": "smc Tm0O",
+   "filter_s": 80,
+   "rmse_rpm": 287.6
+  },
+  {
+   "reading": "hid NAND CH0 temp",
+   "filter_s": 10,
+   "rmse_rpm": 287.7
+  },
+  {
+   "reading": "smc Tg2S",
+   "filter_s": 120,
+   "rmse_rpm": 287.7
+  },
+  {
+   "reading": "smc Tm0R",
+   "filter_s": 80,
+   "rmse_rpm": 287.7
+  },
+  {
+   "reading": "smc Ts0d",
+   "filter_s": 80,
+   "rmse_rpm": 287.8
+  },
+  {
+   "reading": "smc Tg2v",
+   "filter_s": 120,
+   "rmse_rpm": 288.0
+  },
+  {
+   "reading": "smc Tm0K",
+   "filter_s": 80,
+   "rmse_rpm": 288.1
+  },
+  {
+   "reading": "smc Tm0u",
+   "filter_s": 80,
+   "rmse_rpm": 288.1
+  },
+  {
+   "reading": "smc TH0x",
+   "filter_s": 10,
+   "rmse_rpm": 288.3
+  },
+  {
+   "reading": "smc TRD6",
+   "filter_s": 120,
+   "rmse_rpm": 288.4
+  },
+  {
+   "reading": "smc Tm12",
+   "filter_s": 80,
+   "rmse_rpm": 288.4
+  },
+  {
+   "reading": "smc TUD6",
+   "filter_s": 120,
+   "rmse_rpm": 288.5
+  },
+  {
+   "reading": "smc Tm1k",
+   "filter_s": 80,
+   "rmse_rpm": 288.5
+  },
+  {
+   "reading": "smc TRDX",
+   "filter_s": 80,
+   "rmse_rpm": 288.8
+  },
+  {
+   "reading": "smc Tg2f",
+   "filter_s": 120,
+   "rmse_rpm": 289.0
+  },
+  {
+   "reading": "smc Tm0t",
+   "filter_s": 80,
+   "rmse_rpm": 289.0
+  },
+  {
+   "reading": "smc Tm0M",
+   "filter_s": 80,
+   "rmse_rpm": 289.1
+  },
+  {
+   "reading": "smc Tm1g",
+   "filter_s": 80,
+   "rmse_rpm": 289.1
+  },
+  {
+   "reading": "smc Ts0l",
+   "filter_s": 120,
+   "rmse_rpm": 289.1
+  },
+  {
+   "reading": "smc Tm0Q",
+   "filter_s": 80,
+   "rmse_rpm": 289.2
+  },
+  {
+   "reading": "smc Ts01",
+   "filter_s": 80,
+   "rmse_rpm": 289.2
+  },
+  {
+   "reading": "smc Tm0n",
+   "filter_s": 80,
+   "rmse_rpm": 289.5
+  },
+  {
+   "reading": "smc Tg0K",
+   "filter_s": 120,
+   "rmse_rpm": 289.6
+  },
+  {
+   "reading": "smc Tg0a",
+   "filter_s": 120,
+   "rmse_rpm": 289.6
+  },
+  {
+   "reading": "smc Tg2y",
+   "filter_s": 120,
+   "rmse_rpm": 289.7
+  },
+  {
+   "reading": "smc Tg2i",
+   "filter_s": 120,
+   "rmse_rpm": 289.8
+  },
+  {
+   "reading": "smc Tm0s",
+   "filter_s": 80,
+   "rmse_rpm": 289.8
+  },
+  {
+   "reading": "smc Tm1p",
+   "filter_s": 80,
+   "rmse_rpm": 289.8
+  },
+  {
+   "reading": "smc TRD4",
+   "filter_s": 120,
+   "rmse_rpm": 290.0
+  },
+  {
+   "reading": "smc Tm15",
+   "filter_s": 80,
+   "rmse_rpm": 290.0
+  },
+  {
+   "reading": "smc Tg1h",
+   "filter_s": 120,
+   "rmse_rpm": 290.1
+  },
+  {
+   "reading": "smc Tm0p",
+   "filter_s": 80,
+   "rmse_rpm": 290.2
+  },
+  {
+   "reading": "smc Tm0q",
+   "filter_s": 80,
+   "rmse_rpm": 290.2
+  },
+  {
+   "reading": "smc Tm0o",
+   "filter_s": 80,
+   "rmse_rpm": 290.4
+  },
+  {
+   "reading": "smc Tg11",
+   "filter_s": 120,
+   "rmse_rpm": 290.5
+  },
+  {
+   "reading": "smc Tg2P",
+   "filter_s": 120,
+   "rmse_rpm": 290.5
+  },
+  {
+   "reading": "smc Tm1s",
+   "filter_s": 80,
+   "rmse_rpm": 290.6
+  },
+  {
+   "reading": "smc Ts00",
+   "filter_s": 80,
+   "rmse_rpm": 290.7
+  },
+  {
+   "reading": "smc Tm0S",
+   "filter_s": 80,
+   "rmse_rpm": 290.8
+  },
+  {
+   "reading": "smc Tm0r",
+   "filter_s": 80,
+   "rmse_rpm": 290.8
+  },
+  {
+   "reading": "smc Tm0y",
+   "filter_s": 80,
+   "rmse_rpm": 290.8
+  },
+  {
+   "reading": "smc Tg0H",
+   "filter_s": 120,
+   "rmse_rpm": 291.1
+  },
+  {
+   "reading": "smc Tg0q",
+   "filter_s": 120,
+   "rmse_rpm": 291.1
+  },
+  {
+   "reading": "smc Tm1h",
+   "filter_s": 80,
+   "rmse_rpm": 291.1
+  },
+  {
+   "reading": "smc Ts0i",
+   "filter_s": 80,
+   "rmse_rpm": 291.1
+  },
+  {
+   "reading": "smc TUD7",
+   "filter_s": 80,
+   "rmse_rpm": 291.2
+  },
+  {
+   "reading": "smc Tm16",
+   "filter_s": 80,
+   "rmse_rpm": 291.3
+  },
+  {
+   "reading": "smc Tm1i",
+   "filter_s": 80,
+   "rmse_rpm": 291.4
+  },
+  {
+   "reading": "smc Tp0J",
+   "filter_s": 80,
+   "rmse_rpm": 291.5
+  },
+  {
+   "reading": "smc Ts02",
+   "filter_s": 80,
+   "rmse_rpm": 291.5
+  },
+  {
+   "reading": "smc Tg3W",
+   "filter_s": 120,
+   "rmse_rpm": 291.6
+  },
+  {
+   "reading": "smc Tm0J",
+   "filter_s": 80,
+   "rmse_rpm": 291.6
+  },
+  {
+   "reading": "smc TRD6",
+   "filter_s": 80,
+   "rmse_rpm": 291.7
+  },
+  {
+   "reading": "smc Tp0V",
+   "filter_s": 80,
+   "rmse_rpm": 291.7
+  },
+  {
+   "reading": "smc TVDM",
+   "filter_s": 80,
+   "rmse_rpm": 291.8
+  },
+  {
+   "reading": "smc TUD6",
+   "filter_s": 80,
+   "rmse_rpm": 291.9
+  },
+  {
+   "reading": "smc Tm0F",
+   "filter_s": 80,
+   "rmse_rpm": 291.9
+  },
+  {
+   "reading": "smc Tm1t",
+   "filter_s": 80,
+   "rmse_rpm": 291.9
+  },
+  {
+   "reading": "smc Tp0H",
+   "filter_s": 80,
+   "rmse_rpm": 292.1
+  },
+  {
+   "reading": "smc Tm0Z",
+   "filter_s": 80,
+   "rmse_rpm": 292.2
+  },
+  {
+   "reading": "smc Ts05",
+   "filter_s": 80,
+   "rmse_rpm": 292.2
+  },
+  {
+   "reading": "smc Tm0w",
+   "filter_s": 80,
+   "rmse_rpm": 292.3
+  },
+  {
+   "reading": "smc Tg35",
+   "filter_s": 120,
+   "rmse_rpm": 292.4
+  },
+  {
+   "reading": "smc Tp0y",
+   "filter_s": 80,
+   "rmse_rpm": 292.5
+  },
+  {
+   "reading": "smc Tp0K",
+   "filter_s": 80,
+   "rmse_rpm": 292.6
+  },
+  {
+   "reading": "smc Tg4d",
+   "filter_s": 120,
+   "rmse_rpm": 292.7
+  },
+  {
+   "reading": "smc Tg2b",
+   "filter_s": 120,
+   "rmse_rpm": 292.8
+  },
+  {
+   "reading": "smc TRD4",
+   "filter_s": 80,
+   "rmse_rpm": 293.0
+  },
+  {
+   "reading": "smc TRDX",
+   "filter_s": 120,
+   "rmse_rpm": 293.0
+  },
+  {
+   "reading": "smc Tm0x",
+   "filter_s": 80,
+   "rmse_rpm": 293.0
+  },
+  {
+   "reading": "smc Tg1y",
+   "filter_s": 120,
+   "rmse_rpm": 293.1
+  },
+  {
+   "reading": "smc Tg1e",
+   "filter_s": 120,
+   "rmse_rpm": 293.2
+  },
+  {
+   "reading": "smc Tg0X",
+   "filter_s": 120,
+   "rmse_rpm": 293.3
+  },
+  {
+   "reading": "smc Tm10",
+   "filter_s": 80,
+   "rmse_rpm": 293.3
+  },
+  {
+   "reading": "smc Tg1b",
+   "filter_s": 120,
+   "rmse_rpm": 293.4
+  },
+  {
+   "reading": "smc Tm1j",
+   "filter_s": 80,
+   "rmse_rpm": 293.5
+  },
+  {
+   "reading": "smc Tm01",
+   "filter_s": 80,
+   "rmse_rpm": 293.6
+  },
+  {
+   "reading": "smc Tm04",
+   "filter_s": 80,
+   "rmse_rpm": 293.6
+  },
+  {
+   "reading": "smc Tg0E",
+   "filter_s": 120,
+   "rmse_rpm": 293.8
+  },
+  {
+   "reading": "smc Tg3T",
+   "filter_s": 120,
+   "rmse_rpm": 293.8
+  },
+  {
+   "reading": "smc Tp0O",
+   "filter_s": 80,
+   "rmse_rpm": 293.9
+  },
+  {
+   "reading": "smc Tg1I",
+   "filter_s": 120,
+   "rmse_rpm": 294.0
+  },
+  {
+   "reading": "smc Tm0z",
+   "filter_s": 80,
+   "rmse_rpm": 294.0
+  },
+  {
+   "reading": "smc Tg03",
+   "filter_s": 120,
+   "rmse_rpm": 294.1
+  },
+  {
+   "reading": "smc Tm0X",
+   "filter_s": 80,
+   "rmse_rpm": 294.1
+  },
+  {
+   "reading": "smc Tp0v",
+   "filter_s": 80,
+   "rmse_rpm": 294.1
+  },
+  {
+   "reading": "smc Ts08",
+   "filter_s": 120,
+   "rmse_rpm": 294.1
+  }
+ ],
+ "slope_spread_rpm_per_s": 20.35,
+ "slope_ranking": [
+  {
+   "reading": "smc TVMR",
+   "rmse_rpm_per_s": 8.27
+  },
+  {
+   "reading": "smc Tm1t",
+   "rmse_rpm_per_s": 8.31
+  },
+  {
+   "reading": "smc Tm0I",
+   "rmse_rpm_per_s": 8.32
+  },
+  {
+   "reading": "smc Ts00",
+   "rmse_rpm_per_s": 8.32
+  },
+  {
+   "reading": "hid PMU tdev4",
+   "rmse_rpm_per_s": 8.33
+  },
+  {
+   "reading": "smc TPMp",
+   "rmse_rpm_per_s": 8.33
+  },
+  {
+   "reading": "smc Ts01",
+   "rmse_rpm_per_s": 8.33
+  },
+  {
+   "reading": "smc Ts0e",
+   "rmse_rpm_per_s": 8.33
+  },
+  {
+   "reading": "smc TVDM",
+   "rmse_rpm_per_s": 8.34
+  },
+  {
+   "reading": "smc TW0p",
+   "rmse_rpm_per_s": 8.34
+  },
+  {
+   "reading": "smc Tm1e",
+   "rmse_rpm_per_s": 8.34
+  },
+  {
+   "reading": "smc Ts0d",
+   "rmse_rpm_per_s": 8.34
+  },
+  {
+   "reading": "smc Tm0J",
+   "rmse_rpm_per_s": 8.35
+  },
+  {
+   "reading": "smc Tm0t",
+   "rmse_rpm_per_s": 8.35
+  },
+  {
+   "reading": "smc Tm0u",
+   "rmse_rpm_per_s": 8.35
+  },
+  {
+   "reading": "smc Tm17",
+   "rmse_rpm_per_s": 8.35
+  },
+  {
+   "reading": "smc Tm1g",
+   "rmse_rpm_per_s": 8.35
+  },
+  {
+   "reading": "smc Ts0f",
+   "rmse_rpm_per_s": 8.35
+  },
+  {
+   "reading": "smc TS0p",
+   "rmse_rpm_per_s": 8.36
+  },
+  {
+   "reading": "smc Tm0v",
+   "rmse_rpm_per_s": 8.36
+  },
+  {
+   "reading": "smc Tm1d",
+   "rmse_rpm_per_s": 8.36
+  },
+  {
+   "reading": "smc Tm1j",
+   "rmse_rpm_per_s": 8.36
+  },
+  {
+   "reading": "smc Ts0i",
+   "rmse_rpm_per_s": 8.36
+  },
+  {
+   "reading": "smc Tm18",
+   "rmse_rpm_per_s": 8.37
+  },
+  {
+   "reading": "smc Tm1f",
+   "rmse_rpm_per_s": 8.37
+  },
+  {
+   "reading": "hid PMU tdie12",
+   "rmse_rpm_per_s": 8.38
+  },
+  {
+   "reading": "smc TSSp",
+   "rmse_rpm_per_s": 8.38
+  },
+  {
+   "reading": "smc Tm0A",
+   "rmse_rpm_per_s": 8.38
+  },
+  {
+   "reading": "smc Tm0w",
+   "rmse_rpm_per_s": 8.38
+  },
+  {
+   "reading": "smc Tm0x",
+   "rmse_rpm_per_s": 8.38
+  },
+  {
+   "reading": "smc Tm19",
+   "rmse_rpm_per_s": 8.38
+  },
+  {
+   "reading": "smc Tm1a",
+   "rmse_rpm_per_s": 8.38
+  },
+  {
+   "reading": "smc Tm1h",
+   "rmse_rpm_per_s": 8.38
+  },
+  {
+   "reading": "smc Tm1p",
+   "rmse_rpm_per_s": 8.38
+  },
+  {
+   "reading": "smc Tm1s",
+   "rmse_rpm_per_s": 8.38
+  },
+  {
+   "reading": "smc TrDe",
+   "rmse_rpm_per_s": 8.38
+  },
+  {
+   "reading": "smc Ts0m",
+   "rmse_rpm_per_s": 8.38
+  },
+  {
+   "reading": "smc TBBp",
+   "rmse_rpm_per_s": 8.39
+  },
+  {
+   "reading": "smc Tm0S",
+   "rmse_rpm_per_s": 8.39
+  },
+  {
+   "reading": "smc Tm0e",
+   "rmse_rpm_per_s": 8.39
+  },
+  {
+   "reading": "smc Tm0o",
+   "rmse_rpm_per_s": 8.39
+  },
+  {
+   "reading": "smc Tm0y",
+   "rmse_rpm_per_s": 8.39
+  },
+  {
+   "reading": "smc Tm15",
+   "rmse_rpm_per_s": 8.39
+  },
+  {
+   "reading": "smc Tm1b",
+   "rmse_rpm_per_s": 8.39
+  },
+  {
+   "reading": "smc Tm1k",
+   "rmse_rpm_per_s": 8.39
+  },
+  {
+   "reading": "hid PMU tdie13",
+   "rmse_rpm_per_s": 8.4
+  },
+  {
+   "reading": "hid PMU tdie4",
+   "rmse_rpm_per_s": 8.4
+  },
+  {
+   "reading": "smc TSDD",
+   "rmse_rpm_per_s": 8.4
+  },
+  {
+   "reading": "smc Tm0D",
+   "rmse_rpm_per_s": 8.4
+  },
+  {
+   "reading": "smc Tm0L",
+   "rmse_rpm_per_s": 8.4
+  },
+  {
+   "reading": "smc Tm0N",
+   "rmse_rpm_per_s": 8.4
+  },
+  {
+   "reading": "smc Tm0O",
+   "rmse_rpm_per_s": 8.4
+  },
+  {
+   "reading": "smc Tm0W",
+   "rmse_rpm_per_s": 8.4
+  },
+  {
+   "reading": "smc Tm0n",
+   "rmse_rpm_per_s": 8.4
+  },
+  {
+   "reading": "smc Tm1i",
+   "rmse_rpm_per_s": 8.4
+  },
+  {
+   "reading": "smc Tm1n",
+   "rmse_rpm_per_s": 8.4
+  },
+  {
+   "reading": "smc TrD7",
+   "rmse_rpm_per_s": 8.4
+  },
+  {
+   "reading": "smc Ts09",
+   "rmse_rpm_per_s": 8.4
+  },
+  {
+   "reading": "hid PMU tdev2",
+   "rmse_rpm_per_s": 8.41
+  },
+  {
+   "reading": "smc Tm0C",
+   "rmse_rpm_per_s": 8.41
+  },
+  {
+   "reading": "smc Tm0K",
+   "rmse_rpm_per_s": 8.41
+  },
+  {
+   "reading": "smc Tm0r",
+   "rmse_rpm_per_s": 8.41
+  },
+  {
+   "reading": "smc Tm0s",
+   "rmse_rpm_per_s": 8.41
+  },
+  {
+   "reading": "smc Tm0z",
+   "rmse_rpm_per_s": 8.41
+  },
+  {
+   "reading": "smc Tm1m",
+   "rmse_rpm_per_s": 8.41
+  },
+  {
+   "reading": "smc TrD0",
+   "rmse_rpm_per_s": 8.41
+  },
+  {
+   "reading": "smc TrD2",
+   "rmse_rpm_per_s": 8.41
+  },
+  {
+   "reading": "smc Ts0a",
+   "rmse_rpm_per_s": 8.41
+  },
+  {
+   "reading": "hid PMU tdie11",
+   "rmse_rpm_per_s": 8.42
+  },
+  {
+   "reading": "smc Tm0M",
+   "rmse_rpm_per_s": 8.42
+  },
+  {
+   "reading": "smc Tm0q",
+   "rmse_rpm_per_s": 8.42
+  },
+  {
+   "reading": "smc Tp0R",
+   "rmse_rpm_per_s": 8.42
+  },
+  {
+   "reading": "smc TrDd",
+   "rmse_rpm_per_s": 8.42
+  },
+  {
+   "reading": "smc Ts05",
+   "rmse_rpm_per_s": 8.42
+  },
+  {
+   "reading": "smc Ts0g",
+   "rmse_rpm_per_s": 8.42
+  },
+  {
+   "reading": "smc TRD2",
+   "rmse_rpm_per_s": 8.43
+  },
+  {
+   "reading": "smc TSVR",
+   "rmse_rpm_per_s": 8.43
+  },
+  {
+   "reading": "smc Tm05",
+   "rmse_rpm_per_s": 8.43
+  },
+  {
+   "reading": "smc Tm0P",
+   "rmse_rpm_per_s": 8.43
+  },
+  {
+   "reading": "smc Tm0X",
+   "rmse_rpm_per_s": 8.43
+  },
+  {
+   "reading": "smc Tm0p",
+   "rmse_rpm_per_s": 8.43
+  },
+  {
+   "reading": "smc Ts0n",
+   "rmse_rpm_per_s": 8.43
+  },
+  {
+   "reading": "hid PMU tdie14",
+   "rmse_rpm_per_s": 8.44
+  },
+  {
+   "reading": "hid PMU tdie5",
+   "rmse_rpm_per_s": 8.44
+  },
+  {
+   "reading": "hid PMU tdie10",
+   "rmse_rpm_per_s": 8.44
+  },
+  {
+   "reading": "hid PMU tdie6",
+   "rmse_rpm_per_s": 8.44
+  },
+  {
+   "reading": "smc Tm0F",
+   "rmse_rpm_per_s": 8.44
+  },
+  {
+   "reading": "smc Tm0R",
+   "rmse_rpm_per_s": 8.44
+  },
+  {
+   "reading": "smc Tm0Y",
+   "rmse_rpm_per_s": 8.44
+  },
+  {
+   "reading": "smc Tm0Z",
+   "rmse_rpm_per_s": 8.44
+  },
+  {
+   "reading": "smc TrD9",
+   "rmse_rpm_per_s": 8.44
+  },
+  {
+   "reading": "smc Ts0j",
+   "rmse_rpm_per_s": 8.44
+  },
+  {
+   "reading": "smc Ts0o",
+   "rmse_rpm_per_s": 8.44
+  },
+  {
+   "reading": "smc Ts0p",
+   "rmse_rpm_per_s": 8.44
+  },
+  {
+   "reading": "smc TRD7",
+   "rmse_rpm_per_s": 8.45
+  },
+  {
+   "reading": "smc Tm0Q",
+   "rmse_rpm_per_s": 8.45
+  },
+  {
+   "reading": "smc Tm0T",
+   "rmse_rpm_per_s": 8.45
+  },
+  {
+   "reading": "smc Tm0V",
+   "rmse_rpm_per_s": 8.45
+  },
+  {
+   "reading": "smc Tm10",
+   "rmse_rpm_per_s": 8.45
+  },
+  {
+   "reading": "smc Tm12",
+   "rmse_rpm_per_s": 8.45
+  }
+ ]
+}
